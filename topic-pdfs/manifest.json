@@ -2,7 +2,7 @@
   "topics": {
     "Java Fundamentals & JVM": {
       "file": "topic-java-fundamentals-jvm.pdf",
-      "count": 63,
+      "count": 66,
       "pages": 3,
       "sheets": 2,
       "fontMin": 9.4,
@@ -10,7 +10,7 @@
     },
     "Types & Operators": {
       "file": "topic-types-operators.pdf",
-      "count": 65,
+      "count": 67,
       "pages": 3,
       "sheets": 2,
       "fontMin": 10.2,
@@ -18,7 +18,7 @@
     },
     "Control Flow & Arrays": {
       "file": "topic-control-flow-arrays.pdf",
-      "count": 30,
+      "count": 33,
       "pages": 2,
       "sheets": 1,
       "fontMin": 9.4,
@@ -26,39 +26,39 @@
     },
     "Classes & Encapsulation": {
       "file": "topic-classes-encapsulation.pdf",
-      "count": 119,
+      "count": 125,
       "pages": 5,
       "sheets": 3,
-      "fontMin": 8.8,
+      "fontMin": 7.8,
       "keyExtraPage": false
     },
     "Methods & Parameters": {
       "file": "topic-methods-parameters.pdf",
-      "count": 44,
-      "pages": 2,
-      "sheets": 1,
+      "count": 52,
+      "pages": 3,
+      "sheets": 2,
       "fontMin": 8.8,
       "keyExtraPage": false
     },
     "Inheritance & Polymorphism": {
       "file": "topic-inheritance-polymorphism.pdf",
-      "count": 96,
+      "count": 99,
       "pages": 4,
       "sheets": 2,
-      "fontMin": 8.8,
+      "fontMin": 8.4,
       "keyExtraPage": false
     },
     "Exceptions": {
       "file": "topic-exceptions.pdf",
-      "count": 22,
-      "pages": 1,
+      "count": 26,
+      "pages": 2,
       "sheets": 1,
-      "fontMin": 9.4,
+      "fontMin": 8.6,
       "keyExtraPage": false
     },
     "Strings & Collections": {
       "file": "topic-strings-collections.pdf",
-      "count": 27,
+      "count": 30,
       "pages": 2,
       "sheets": 1,
       "fontMin": 10.2,
@@ -74,10 +74,10 @@
     },
     "Web Java & .NET": {
       "file": "topic-web-java-net.pdf",
-      "count": 74,
-      "pages": 3,
+      "count": 95,
+      "pages": 4,
       "sheets": 2,
-      "fontMin": 8.8,
+      "fontMin": 9.2,
       "keyExtraPage": false
     }
   },
