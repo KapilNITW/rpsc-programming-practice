@@ -2,7 +2,7 @@
   "topics": {
     "Java Fundamentals & JVM": {
       "file": "topic-java-fundamentals-jvm.pdf",
-      "count": 66,
+      "count": 67,
       "pages": 3,
       "sheets": 2,
       "fontMin": 9.4,
@@ -10,7 +10,7 @@
     },
     "Types & Operators": {
       "file": "topic-types-operators.pdf",
-      "count": 67,
+      "count": 68,
       "pages": 3,
       "sheets": 2,
       "fontMin": 10.2,
@@ -26,15 +26,15 @@
     },
     "Classes & Encapsulation": {
       "file": "topic-classes-encapsulation.pdf",
-      "count": 125,
-      "pages": 5,
+      "count": 128,
+      "pages": 6,
       "sheets": 3,
-      "fontMin": 7.8,
+      "fontMin": 8.6,
       "keyExtraPage": false
     },
     "Methods & Parameters": {
       "file": "topic-methods-parameters.pdf",
-      "count": 52,
+      "count": 53,
       "pages": 3,
       "sheets": 2,
       "fontMin": 8.8,
@@ -42,10 +42,10 @@
     },
     "Inheritance & Polymorphism": {
       "file": "topic-inheritance-polymorphism.pdf",
-      "count": 99,
-      "pages": 4,
-      "sheets": 2,
-      "fontMin": 8.4,
+      "count": 102,
+      "pages": 5,
+      "sheets": 3,
+      "fontMin": 8.8,
       "keyExtraPage": false
     },
     "Exceptions": {
@@ -74,9 +74,9 @@
     },
     "Web Java & .NET": {
       "file": "topic-web-java-net.pdf",
-      "count": 95,
-      "pages": 4,
-      "sheets": 2,
+      "count": 102,
+      "pages": 5,
+      "sheets": 3,
       "fontMin": 9.2,
       "keyExtraPage": false
     }
