@@ -1,0 +1,62 @@
+{
+  "topics": {
+    "file": "all-practice.pdf",
+    "count": 200,
+    "pages": 13,
+    "sheets": 7,
+    "topics": 10,
+    "bookmarks": [
+      [
+        1,
+        "Java Fundamentals & JVM (19 Q)",
+        1
+      ],
+      [
+        1,
+        "Types & Operators (25 Q)",
+        2
+      ],
+      [
+        1,
+        "Control Flow & Arrays (8 Q)",
+        3
+      ],
+      [
+        1,
+        "Classes & Encapsulation (56 Q)",
+        4
+      ],
+      [
+        1,
+        "Methods & Parameters (16 Q)",
+        7
+      ],
+      [
+        1,
+        "Inheritance & Polymorphism (50 Q)",
+        8
+      ],
+      [
+        1,
+        "Exceptions (3 Q)",
+        10
+      ],
+      [
+        1,
+        "Strings & Collections (5 Q)",
+        11
+      ],
+      [
+        1,
+        "I/O & Streams (1 Q)",
+        12
+      ],
+      [
+        1,
+        "Web Java & .NET (17 Q)",
+        13
+      ]
+    ],
+    "bytes": 190631
+  }
+}
